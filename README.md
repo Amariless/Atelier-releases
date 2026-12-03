@@ -5,12 +5,13 @@
 <h1 align="center">Atelier</h1>
 
 <p align="center">
-  A creative toolbox for your desktop: music, drawing, pre-production, focus timers, phone sync and system tools in one window.
+  A creative toolbox for your desktop: music, pre-production, focus timers, phone sync and system tools in one window.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.1/Atelier_0.1.1_x64-setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=d9822b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
-  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.1/Atelier_0.1.1_amd64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=d9822b&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_x64-setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=d9822b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_amd64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=d9822b&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_universal.dmg"><img src="https://img.shields.io/badge/macOS-untested_.dmg-17161c?style=for-the-badge&labelColor=6b6b73&logo=apple&logoColor=white" alt="Download for macOS (untested)"></a>
 </p>
 
 <p align="center">
@@ -27,8 +28,8 @@ Atelier gathers the small tools I use every day for audiovisual projects and for
   <tr>
     <td width="50%" valign="top">
       <h3>Music</h3>
-      <p>Download songs from YouTube, SoundCloud and many other sites as MP3, with cover, artist and title already filled in. Listen to a song before you download it, and fix a bad download by replacing it with a better version.</p>
-      <p>It also suggests new songs based on the music you already have, and you can hide the ones you don't want to see again.</p>
+      <p>Download songs from YouTube, SoundCloud and many other sites as MP3, with cover, artist and title already filled in. Smart search compares several sources and picks the best quality. Listen to a song before you download it, and fix a bad download by replacing it with a better version.</p>
+      <p>It also suggests new songs based on the music you already have, and you can hide the ones you don't want to see again. It needs <code>ffmpeg</code> installed.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Metadata Editor</h3>
@@ -48,61 +49,78 @@ Atelier gathers the small tools I use every day for audiovisual projects and for
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Drawing</h3>
-      <p>A canvas for sketches and quick paintings: layers, pressure-sensitive brushes, selections you can copy and paste, blur and sharpen filters, undo and redo, zoom and export.</p>
-    </td>
-    <td width="50%" valign="top">
       <h3>Clock</h3>
       <p>Pomodoro timer, stopwatch, countdown timer, clock and weather for your city, in one tool that keeps running in the background.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Sync</h3>
       <p>Keep folders in sync between your computer, your phone and other devices with Syncthing, managed entirely from Atelier. Add devices with a QR code, pause folders and resolve conflicts without leaving the app. It can also find duplicate files in your synced folders.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>KDE Connect</h3>
-      <p>Connect your phone to see its notifications, share the clipboard, send files and text, send SMS and ring it when you can't find it.</p>
+      <p>Uses the KDE Connect of your computer (and offers to install it) to see your phone's notifications, share the clipboard, send files and text, send SMS and ring it when you can't find it.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>System</h3>
+      <p>A resource monitor and task manager, screen brightness, keeping the screen awake and scheduled shutdown.</p>
+      <p>Take screenshots straight to the clipboard with your own shortcut, pick colors from the screen, manage startup apps, uninstall programs along with their leftovers and clean temporary files.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>System</h3>
-      <p>A resource monitor and task manager (with GPU use per process), screen brightness, monitors, color mode, keeping the screen awake and scheduled shutdown.</p>
-      <p>Take screenshots straight to the clipboard with your own shortcut, pick colors from the screen, manage startup apps, uninstall programs along with their leftovers and clean temporary files. Changes like brightness or color mode can all be reverted at once.</p>
-    </td>
-    <td width="50%" valign="top">
       <h3>Settings</h3>
       <p>Themes and appearance for the whole app, your own icon for each tool, and whether Atelier starts with your computer, in front or quietly in the background.</p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
-Some system tools, like driver updates, are only available on Windows. The interface is in Spanish for now.
+Some system tools depend on the operating system: driver updates and color filters are only available on Windows, and macOS has no brightness control. The interface is in Spanish for now.
 
-## Download
+## Install
 
-| System | Download | Notes |
-|---|---|---|
-| **Windows** | [Installer (.exe)](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.1/Atelier_0.1.1_x64-setup.exe) | Windows 10 or 11. If SmartScreen shows up, choose *More info → Run anyway*. The installer isn't signed with a paid certificate. |
-| **Linux** | [AppImage](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.1/Atelier_0.1.1_amd64.AppImage) | 64-bit PCs. Make it executable (`chmod +x`) and open it. |
+### Windows 10 or 11 (64-bit)
 
-### Linux: install or update with one command
+Paste this into PowerShell. It needs no admin rights, checks the download and updates Atelier if you run it again.
 
-Works on any 64-bit distribution with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 and later). It needs no admin password, checks the download against its SHA-256 sum and adds Atelier to your applications menu. Run the same command again to update.
+```powershell
+irm https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.ps1 | iex
+```
+
+Or download the [installer](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_x64-setup.exe). If SmartScreen shows up, choose *More info → Run anyway*: the installer isn't signed with a paid certificate.
+
+### Linux (64-bit)
+
+Works on any distribution with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 and later). It needs no admin password, checks the download against its SHA-256 sum and adds Atelier to your applications menu. Run the same command again to update.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh
 ```
 
-To uninstall (your data is kept): `curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh -s -- --uninstall`
+Or download the [AppImage](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_amd64.AppImage), make it executable (`chmod +x`) and open it.
 
-The "Source code" links GitHub adds to every release are not the program; this repository only holds the installers.
+### macOS 11 or newer (untested)
 
-There's no macOS version yet. Older versions and release notes are on the [Releases](https://github.com/Amariless/Atelier-releases/releases) page.
+> **Warning:** the macOS build has never been run on a Mac. Expect bugs and missing features, and please report them.
 
-Atelier checks for new versions by itself. On Windows the update button installs it for you; on Linux it does too when installed as an AppImage, and otherwise it shows the command above. Updates are signed, so the app only accepts files published here.
+```sh
+curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh
+```
+
+You can also use the [.dmg](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.2/Atelier_0.1.2_universal.dmg). It isn't notarized, so macOS blocks it the first time: allow it in *System Settings → Privacy & Security*.
+
+- Music needs `ffmpeg` (`brew install ffmpeg`); text recognition needs `tesseract` (`brew install tesseract tesseract-lang`).
+- Screenshots need the *Screen Recording* permission; uninstalling apps and scheduled shutdown need the *Automation* permission.
+
+To uninstall on Linux or macOS (your data is kept): `curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh -s -- --uninstall`
+
+## Updates
+
+Atelier checks for new versions by itself and shows the command that updates it. Where it can, it also installs the update for you. Updates are signed, so the app only accepts files published here.
+
+The "Source code" links GitHub adds to every release are not the program; this repository only holds the installers. Older versions and release notes are on the [Releases](https://github.com/Amariless/Atelier-releases/releases) page.
 
 ## Feedback
 
