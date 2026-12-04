@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_x64-setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=d9822b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
-  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_amd64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=d9822b&logo=linux&logoColor=white" alt="Download for Linux"></a>
-  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_universal.dmg"><img src="https://img.shields.io/badge/macOS-untested_.dmg-17161c?style=for-the-badge&labelColor=6b6b73&logo=apple&logoColor=white" alt="Download for macOS (untested)"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_x64-setup.exe"><img src="https://img.shields.io/badge/Windows-Installer_.exe-17161c?style=for-the-badge&labelColor=d9822b&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNCA5LjggMnY5LjRIMHpNMTEgMS44IDI0IDB2MTEuM0gxMXpNMCAxMi42aDkuOFYyMkwwIDIwLjZ6TTExIDEyLjZoMTNWMjRsLTEzLTEuOHoiLz48L3N2Zz4=" alt="Download for Windows"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_amd64.AppImage"><img src="https://img.shields.io/badge/Linux-AppImage-17161c?style=for-the-badge&labelColor=d9822b&logo=linux&logoColor=white" alt="Download for Linux"></a>
+  <a href="https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_universal.dmg"><img src="https://img.shields.io/badge/macOS-untested_.dmg-17161c?style=for-the-badge&labelColor=6b6b73&logo=apple&logoColor=white" alt="Download for macOS (untested)"></a>
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ Paste this into PowerShell. It needs no admin rights, checks the download and up
 irm https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.ps1 | iex
 ```
 
-Or download the [installer](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_x64-setup.exe). If SmartScreen shows up, choose *More info → Run anyway*: the installer isn't signed with a paid certificate.
+Or download the [installer](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_x64-setup.exe). If SmartScreen shows up, choose *More info → Run anyway*: the installer isn't signed with a paid certificate.
 
 ### Linux (64-bit)
 
@@ -99,7 +99,7 @@ Works on any distribution with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fed
 curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh
 ```
 
-Or download the [AppImage](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_amd64.AppImage), make it executable (`chmod +x`) and open it.
+Or download the [AppImage](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_amd64.AppImage), make it executable (`chmod +x`) and open it.
 
 ### macOS 11 or newer (untested)
 
@@ -109,7 +109,7 @@ Or download the [AppImage](https://github.com/Amariless/Atelier-releases/release
 curl -fsSL https://raw.githubusercontent.com/Amariless/Atelier-releases/main/install.sh | sh
 ```
 
-You can also use the [.dmg](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.3/Atelier_0.1.3_universal.dmg). It isn't notarized, so macOS blocks it the first time: allow it in *System Settings → Privacy & Security*.
+You can also use the [.dmg](https://github.com/Amariless/Atelier-releases/releases/download/v0.1.4/Atelier_0.1.4_universal.dmg). It isn't notarized, so macOS blocks it the first time: allow it in *System Settings → Privacy & Security*.
 
 - Music needs `ffmpeg` (`brew install ffmpeg`); text recognition needs `tesseract` (`brew install tesseract tesseract-lang`).
 - Screenshots need the *Screen Recording* permission; uninstalling apps and scheduled shutdown need the *Automation* permission.
